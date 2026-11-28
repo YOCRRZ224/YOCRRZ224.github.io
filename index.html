@@ -2088,6 +2088,68 @@ body.yvx-bg-active #yvx-global-bg {
   }
 }
 
+.shots {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 13px 25px;
+    border: 1px solid #b9573d;
+    border-radius: 14px;
+
+    background: linear-gradient(135deg, #d16b4c, #bd543a);
+    color: #fffaf5;
+
+    font: 500 14px/1.2 "Inter", sans-serif;
+    letter-spacing: -0.2px;
+    text-decoration: none;
+
+    box-shadow: 0 3px 8px rgba(165, 75, 48, 0.14);
+
+    transition:
+        transform 250ms cubic-bezier(.2,.8,.2,1),
+        background 250ms ease,
+        box-shadow 250ms ease,
+        border-color 250ms ease;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+.shots i {
+    font-size: 16px;
+    transition: transform 250ms ease;
+}
+
+.shots:hover {
+    background: linear-gradient(135deg, #dc7959, #c45a3d);
+    border-color: #a94730;
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 18px rgba(165, 75, 48, 0.2);
+}
+
+.shots:hover i {
+    transform: translate(3px, -3px);
+}
+
+.shots:active {
+    transform: translateY(-1px) scale(0.97);
+    box-shadow: 0 2px 5px rgba(165, 75, 48, 0.15);
+}
+
+.shots:focus-visible {
+    outline: 3px solid rgba(196, 90, 61, 0.3);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .shots,
+    .shots i {
+        transition: none;
+    }
+}
+
 </style>
 
 <div id="boot">
@@ -2603,7 +2665,7 @@ i m <span>Aditya</span> umm better known as <span>yocrrz</span> i do code and br
 
   </div>
    <a
-    class="blog-visit"
+    class="shots"
     href="https://shots.yocrrz.is-a.dev"
     target="_blank"
     rel="noopener noreferrer"
